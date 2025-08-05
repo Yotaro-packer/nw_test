@@ -1,0 +1,101 @@
+body{
+  /* 背景設定 */
+  background-color: rgba(255, 255, 210, 0.8) !important; /* Bootstrapの設定を上書き */
+  background-image: url(../images/yotaro-.png);
+  background-blend-mode: overlay; /* background-colorを画像に重ねる */
+  background-size: 10%;
+  background-position: center;
+
+  /* ナビゲーションバーに被らないようにする */
+  padding-top: 56px;
+}
+footer{
+  margin: 50px 0 20px 0;
+  text-align: center;
+}
+
+/* for about.html */
+.title-container{
+  width: 60vw;
+  height: 46vh;
+  padding: 8vh 0;
+}
+.title{
+  display: flex;
+  width: max-content;
+  height: 60%;
+  font-size: 6vw;
+  align-items: center;
+}
+.subtitle{
+  display: flex;
+  width: max-content;
+  height: 40%;
+  font-size: 2vw;
+  align-items: center;
+}
+.topic-container{
+  width: 50vw;
+}
+.topic{
+  height: 200px;
+  margin: 0;
+}
+
+/* for about.html and recommendation.html */
+.contents-container{
+  width: 65vw;
+  background-color: rgba(255, 255, 255, 0.65);
+  border: 5px solid;
+  border-color: orange;
+  border-radius: 5vmin;
+  margin: 10vh auto;
+  padding: 1vh;
+}
+.headline{
+  border-bottom: 3px solid;
+  border-color: orange;
+  width: max-content;
+  padding: 0 4vw;
+  margin: auto;
+  margin-bottom: 3vh;
+  text-align: center;
+  font-size: 2vw;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.content{
+  display: flex;
+  margin: 0 3vw 3vh;
+}
+.icon{
+  width: 30%;
+  border-radius: 50%;
+}
+.text{
+  margin: 2vh 3vw;
+}
+
+/* for recommendation.html */
+.steam-icon{
+  width: 50%;
+  object-fit: contain;
+}
+
+/* for contact.html */
+legend{
+  font-size: 1.5vw;
+}
+#name{
+  width: 50%;
+  font-size: 1.3vw;
+}
+textarea{
+  width: 80%;
+}
+.link{
+  width: max-content;
+}
+a>img{
+  width: 5vw;
+}
